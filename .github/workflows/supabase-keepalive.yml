@@ -1,10 +1,10 @@
-# Pings the paintbook database every 3 days so Supabase's free tier
+# Pings the paintbook database every day so Supabase's free tier
 # doesn't pause it for inactivity. Uses only the public (publishable) key,
 # which is already in the website's code.
 name: Keep paintbook database awake
 on:
   schedule:
-    - cron: "17 12 */3 * *"
+    - cron: "17 12 * * *"
   workflow_dispatch:
 jobs:
   ping:
